@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "Uindou (Package)": {
+      "commandName": "MsixPackage"
+    }
+  }
+}

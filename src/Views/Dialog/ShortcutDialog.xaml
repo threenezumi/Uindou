@@ -1,0 +1,52 @@
+<ContentDialog
+  x:Class="Uindou.Views.Dialog.ShortcutDialog"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+  xmlns:local="using:Uindou.Controls"
+  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+  x:Uid="SettingsPage_ShortcutDialog"
+  DefaultButton="Primary"
+  mc:Ignorable="d">
+
+  <StackPanel
+    Margin="0,8,0,0"
+    Spacing="16">
+    <TextBlock
+      x:Uid="SettingsPage_ShortcutDialog_Prompt"
+      HorizontalAlignment="Left" />
+
+    <Border
+      Padding="32"
+      BorderThickness="0"
+      CornerRadius="4">
+      <local:ShortcutKeyView
+        x:Name="KeyView"
+        MinHeight="32"
+        HorizontalAlignment="Center" />
+    </Border>
+
+    <HyperlinkButton
+      x:Name="ResetButton"
+      HorizontalAlignment="Center"
+      VerticalAlignment="Center"
+      Click="ResetButton_Click">
+      <StackPanel
+        HorizontalAlignment="Center"
+        Orientation="Horizontal">
+        <FontIcon
+          Margin="0,0,4,0"
+          FontSize="14"
+          Glyph="&#xE845;" />
+        <TextBlock
+          x:Uid="SettingsPage_ShortcutDialog_ResetLabel"
+          HorizontalAlignment="Center" />
+      </StackPanel>
+    </HyperlinkButton>
+
+    <TextBlock
+      x:Uid="SettingsPage_ShortcutDialog_Note"
+      Opacity="0.8"
+      Style="{StaticResource CaptionTextBlockStyle}" />
+  </StackPanel>
+</ContentDialog>
